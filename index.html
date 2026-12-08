@@ -26,23 +26,37 @@
       margin: 0 auto;
     }
     header {
-      padding: 2.5rem 0 2.5rem;
+      padding: 2.25rem 0 2.5rem;
       border-bottom: 1px solid var(--border);
+    }
+    .profile-top {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      margin-bottom: 1.15rem;
+    }
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--accent);
+      flex-shrink: 0;
+      background-color: var(--card);
     }
     .badge {
       display: inline-block;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
       color: var(--accent);
       background: rgba(56, 189, 248, 0.12);
-      padding: 0.3rem 0.8rem;
+      padding: 0.28rem 0.75rem;
       border-radius: 999px;
-      margin-bottom: 1rem;
+      margin-bottom: 0.5rem;
     }
     h1 {
-      font-size: 2.2rem;
+      font-size: 2rem;
       line-height: 1.2;
-      margin-bottom: 0.85rem;
     }
     .bio {
       color: var(--muted);
@@ -77,22 +91,9 @@
       padding: 2.3rem 0;
       border-bottom: 1px solid var(--border);
     }
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 1.25rem;
-    }
     h2 {
       font-size: 1.35rem;
-    }
-    .section-link {
-      color: var(--accent);
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
+      margin-bottom: 1.25rem;
     }
     .grid {
       display: grid;
@@ -180,30 +181,40 @@
       font-size: 0.85rem;
       text-align: center;
     }
+    @media (max-width: 500px) {
+      .profile-top {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      h1 {
+        font-size: 1.75rem;
+      }
+    }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <span class="badge">Creative Design &bull; Content Production &bull; Concepting</span>
-      <h1>Muhammad Daffa Munjazi</h1>
+      <div class="profile-top">
+        <img src="foto.jpg.jpeg" alt="Muhammad Daffa Munjazi" class="avatar" />
+        <div>
+          <span class="badge">Creative Design &bull; Content Production &bull; Concepting</span>
+          <h1>Muhammad Daffa Munjazi</h1>
+        </div>
+      </div>
       <p class="bio">
         Mahasiswa Komunikasi dan Penyiaran Islam (UIN Sultan Maulana Hasanuddin Banten) dengan fokus pada desain grafis, produksi video, dan operasional live streaming. Terbiasa berperan sebagai konseptor sekaligus eksekutor untuk mengubah ide menjadi karya visual yang siap tayang.
       </p>
       <div class="cta-group">
         <a href="https://canva.link/wtdtnuuwifw9gg1" target="_blank" class="btn btn-primary">Lihat Slide Portofolio (Canva)</a>
-        <a href="https://wa.me/6285159533038" target="_blank" class="btn btn-secondary">WhatsApp</a>
-        <a href="mailto:daffamunjazie212@gmail.com" class="btn btn-secondary">Email</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=daffamunjazie212@gmail.com" target="_blank" class="btn btn-secondary">Email</a>
         <a href="https://www.instagram.com/dafmunz_/" target="_blank" class="btn btn-secondary">Instagram</a>
         <a href="https://www.linkedin.com/in/muhammad-daffa-munjazi-830689196/" target="_blank" class="btn btn-secondary">LinkedIn</a>
       </div>
     </header>
 
     <section>
-      <div class="section-head">
-        <h2>Proyek Pilihan</h2>
-        <a href="https://canva.link/wtdtnuuwifw9gg1" target="_blank" class="section-link">Buka Detail di Canva &rarr;</a>
-      </div>
+      <h2>Proyek Pilihan</h2>
       <div class="grid">
         <div class="card">
           <div>
@@ -211,7 +222,7 @@
             <h3>Podcast Ansor Banten</h3>
             <p>Menangani setup kamera, penyusunan script, video editing, dan pembuatan thumbnail untuk mendukung produksi sekitar 29 episode podcast di YouTube Ansor Banten.</p>
           </div>
-          <a href="https://canva.link/wtdtnuuwifw9gg1" target="_blank">Lihat Studi Kasus &rarr;</a>
+          <a href="https://youtu.be/nlbjG5KgA10" target="_blank">Tonton Sample di YouTube &rarr;</a>
         </div>
 
         <div class="card">
@@ -220,7 +231,7 @@
             <h3>Livestream Kultum Ramadan</h3>
             <p>Mengelola kebutuhan teknis siaran langsung menggunakan kamera dan OBS Studio dari tahap persiapan hingga tayang selama sekitar 15 hari di bulan Ramadan.</p>
           </div>
-          <a href="https://canva.link/wtdtnuuwifw9gg1" target="_blank">Lihat Studi Kasus &rarr;</a>
+          <a href="https://www.youtube.com/live/ttCC7r2z_dk" target="_blank">Tonton Rekaman Live di YouTube &rarr;</a>
         </div>
 
         <div class="card">
@@ -229,7 +240,7 @@
             <h3>Social Media Visual Kampf.id</h3>
             <p>Mengerjakan photo editing, color grading, serta pengolahan materi visual media sosial untuk menjaga konsistensi identitas brand clothing Kampf.id.</p>
           </div>
-          <a href="https://canva.link/wtdtnuuwifw9gg1" target="_blank">Lihat Studi Kasus &rarr;</a>
+          <a href="https://www.instagram.com/kampf.id/" target="_blank">Lihat Hasil Visual di Instagram &rarr;</a>
         </div>
       </div>
     </section>
